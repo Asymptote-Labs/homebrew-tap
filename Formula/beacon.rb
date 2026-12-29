@@ -5,15 +5,15 @@
 class Beacon < Formula
   desc "Open-source endpoint agent for local AI runtime telemetry"
   homepage "https://asymptotelabs.ai"
-  version "1.4.20"
+  version "1.4.21"
   license "MIT"
 
   depends_on "asymptote-labs/tap/beacon-vector" if OS.mac?
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/asymptote-labs/agent-beacon/releases/download/v1.4.20/beacon_1.4.20_darwin_amd64.tar.gz"
-      sha256 "620a1b2ba0688327412abbcc9b02353747fb1e573401f2a513d92f1db39587ba"
+      url "https://github.com/asymptote-labs/agent-beacon/releases/download/v1.4.21/beacon_1.4.21_darwin_amd64.tar.gz"
+      sha256 "6a8d9273d46f1bc8df5fafeb2ef39cbfcaec2d998ecc8498464e99d4c6d7a5bc"
 
       def install
         bin.install "beacon"
@@ -23,8 +23,8 @@ class Beacon < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/asymptote-labs/agent-beacon/releases/download/v1.4.20/beacon_1.4.20_darwin_arm64.tar.gz"
-      sha256 "57f86d41f97a5dc70bf5bf13c7e1538994ffad44cfbaea6ce5c05ee612e7bb0e"
+      url "https://github.com/asymptote-labs/agent-beacon/releases/download/v1.4.21/beacon_1.4.21_darwin_arm64.tar.gz"
+      sha256 "3a0f909432558d2c96eab05999d9bb74a24b963ddd8546f277f22fac6662b24e"
 
       def install
         bin.install "beacon"
@@ -37,8 +37,8 @@ class Beacon < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/asymptote-labs/agent-beacon/releases/download/v1.4.20/beacon_1.4.20_linux_amd64.tar.gz"
-      sha256 "b01573e8c7bf2b2551108b233b9799c49fcab3f1f26450d47e403454a267f33f"
+      url "https://github.com/asymptote-labs/agent-beacon/releases/download/v1.4.21/beacon_1.4.21_linux_amd64.tar.gz"
+      sha256 "ae9aaa389a2614c69ecf6a263aa43545bebb9fdbd685a09bb793f3fe82cdf2fc"
       def install
         bin.install "beacon"
         bin.install "beacon-hooks"
@@ -47,8 +47,8 @@ class Beacon < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/asymptote-labs/agent-beacon/releases/download/v1.4.20/beacon_1.4.20_linux_arm64.tar.gz"
-      sha256 "e93b7ecccbd335d22c233ba1cc05de459ee6a13162b8d44d04569be40dd1076d"
+      url "https://github.com/asymptote-labs/agent-beacon/releases/download/v1.4.21/beacon_1.4.21_linux_arm64.tar.gz"
+      sha256 "7734b610862772624b6b8235e3baf3113f6a98d55816226dce4d251ba31b7a72"
       def install
         bin.install "beacon"
         bin.install "beacon-hooks"
